@@ -1,5 +1,12 @@
 # JIAYU 系统监控 1.0.3
 
+> [!IMPORTANT]
+> **许可更新｜MIT + No Claude（MITNC-1.0）**
+>
+> JIAYU STUDIO 对本项目自有且有权重新授权的内容采用 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) 作为重新发行的许可，范围包括经核实后重新发布的历史版本，不只限于今后开发的版本。请以每份发行包随附的许可文件为准。已依法取得的旧版副本仍适用取得时的许可，第三方组件继续适用各自的许可。
+>
+> **Licensing update:** MITNC-1.0 applies to newly issued copies of eligible JIAYU STUDIO material, including historical versions when reissued with the new license. This notice does not revoke existing grants or change third-party licenses.
+
 Apple Silicon / macOS 14+ 原生菜单栏工具，Swift + AppKit + SwiftUI，无第三方运行依赖。
 
 ## 下载与安装
@@ -66,9 +73,3 @@ SMC 结构和传感器知识也来自 **exelban/stats**：https://github.com/exe
 源码按 [MIT License](LICENSE) 发布，第三方版权声明保留于 [ThirdParty](ThirdParty)。这是独立衍生项目，不代表上游作者背书。
 
 免责声明：这个工具是通过 **AI 与人工协作**完成的。它原本只是我根据自己的需求制作的一个个人小工具。我保留这个代码仓库主要是为了方便以后备份和使用，同时也分享给社区，希望它能对其他同样在寻找简单实用工具的人有所帮助。
-
-## 后续版本许可 / License for future releases
-
-自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
-
-Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
